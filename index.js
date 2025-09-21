@@ -2,7 +2,7 @@ import express from "express";
 import mongoose from "mongoose";
 import dotenv from "dotenv";
 import urlRoutes from "./routes/urlRoutes.js";
-import { Log } from "./middleware/logger.js";
+import { Log } from "./logger.js";
 
 dotenv.config();
 

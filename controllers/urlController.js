@@ -2,7 +2,7 @@ import crypto from "crypto";
 import axios from "axios";
 import Url from "../models/Url.js";
 import Click from "../models/Click.js";
-import { Log } from "../middleware/logger.js";
+import { Log } from "../logger.js";
 
 const BASE_URL = "http://localhost:5000"; // update with your domain
 const GEO_API = "https://ipapi.co";
